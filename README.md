@@ -17,7 +17,7 @@ Aqui você encontrará:
 >
 > <https://github.com/ztoninii/Curso-de-Python---T-o-Me-Why>
 
-## 🎯 Objetivos de Aprendizado
+## Objetivos de Aprendizado
 
 Ao concluir este curso e os exercícios deste repositório, os principais objetivos são:
 
@@ -40,7 +40,7 @@ Acompanhe o trabalho incrível do professor e apoie a comunidade gratuita de pro
 | **GitHub** | [github.com/TeoMeWhy](https://github.com/TeoMeWhy) |
 | **Instagram** | [@teomewhy](https://www.instagram.com/teomewhy/) |
 
-## 🤝 Contribuições e Feedback
+## Contribuições e Feedback
 
 Este é um repositório pessoal de estudos, mas sugestões de melhorias, correções de código e dicas de boas práticas são sempre bem-vindas!
 
