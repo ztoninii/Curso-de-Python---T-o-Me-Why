@@ -13,9 +13,15 @@ Com uma didática leve, direta e voltada para problemas reais do mercado de trab
 
 | Canal / Plataforma | Link de Acesso |
 | :--- | :---: |
+<<<<<<< HEAD
 | YouTube |  [Youtube](https://www.youtube.com/@teomewhy)|
 | Instagram| [Instagram](https://www.instagram.com/teomewhy/?hl=pt) |
 | Repositório Oficial | [Github](https://www.instagram.com/teomewhy/?hl=pt)  |
+=======
+| YouTube | youtube.com/@teomewhy|
+| Instagram| https://www.instagram.com/teomewhy/?hl=pt |
+| Repositório Oficial | https://github.com/TeoMeWhy |
+>>>>>>> 520f03a (Modificando alguns detalhes no README.md)
 
 # Contribuições e Feedback
 Este é um repositório pessoal de estudos, mas feedbacks, dicas de otimização de código e sugestões de boas práticas são sempre muito bem-vindos!
@@ -34,4 +40,8 @@ Feito com muita dedicação, café e código por ztoninii.
 
 Se este repositório te ajudou ou te inspirou a começar nos estudos de Python, deixe uma estrela!
 
+<<<<<<< HEAD
 > "O melhor momento para aprender algo novo foi ontem. O segundo melhor momento é agora."
+=======
+> "O melhor momento para aprender algo novo foi ontem. O segundo melhor momento é agora."
+>>>>>>> 520f03a (Modificando alguns detalhes no README.md)
